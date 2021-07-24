@@ -1,5 +1,4 @@
-Welcome to the zentaopms wiki!
-https://www.zentao.pm/book/zentaomanual/free-open-source-alm-tool-source-code-15.html
+[Install documentation](https://www.zentao.pm/book/zentaomanual/free-open-source-alm-tool-source-code-15.html)
 
 <div class="article book-content" id="book" data-id="15"> 
         <header> 
